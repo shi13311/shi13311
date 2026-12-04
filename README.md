@@ -51,3 +51,15 @@
 
 ---
 [![](https://visitcount.itsvg.in/api?id=shi13311&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/shi13311/shi13311/tree/main/0001-two-sum/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0001-two-sum](https://github.com/shi13311/shi13311/tree/main/0001-two-sum/) | Easy |
+<!---LeetCode Topics End-->

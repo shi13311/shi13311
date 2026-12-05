@@ -61,6 +61,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shi13311/shi13311/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shi13311/shi13311/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/shi13311/shi13311/tree/main/0053-maximum-subarray/) | Medium |
+| [0066-plus-one](https://github.com/shi13311/shi13311/tree/main/0066-plus-one/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -78,4 +79,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/shi13311/shi13311/tree/main/0053-maximum-subarray/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0066-plus-one](https://github.com/shi13311/shi13311/tree/main/0066-plus-one/) | Easy |
 <!---LeetCode Topics End-->

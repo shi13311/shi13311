@@ -62,6 +62,7 @@
 | [0027-remove-element](https://github.com/shi13311/shi13311/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/shi13311/shi13311/tree/main/0053-maximum-subarray/) | Medium |
 | [0066-plus-one](https://github.com/shi13311/shi13311/tree/main/0066-plus-one/) | Easy |
+| [0088-merge-sorted-array](https://github.com/shi13311/shi13311/tree/main/0088-merge-sorted-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -71,6 +72,7 @@
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shi13311/shi13311/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shi13311/shi13311/tree/main/0027-remove-element/) | Easy |
+| [0088-merge-sorted-array](https://github.com/shi13311/shi13311/tree/main/0088-merge-sorted-array/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -83,4 +85,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0066-plus-one](https://github.com/shi13311/shi13311/tree/main/0066-plus-one/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0088-merge-sorted-array](https://github.com/shi13311/shi13311/tree/main/0088-merge-sorted-array/) | Easy |
 <!---LeetCode Topics End-->

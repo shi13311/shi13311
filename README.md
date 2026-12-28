@@ -95,8 +95,37 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shi13311/shi13311/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 ## Manacher
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shi13311/shi13311/tree/main/0005-longest-palindromic-substring/) | Medium |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Rolling Hash
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Suffix Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Hash Function
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
 <!---LeetCode Topics End-->

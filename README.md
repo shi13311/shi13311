@@ -61,6 +61,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shi13311/shi13311/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/shi13311/shi13311/tree/main/0027-remove-element/) | Easy |
 | [0053-maximum-subarray](https://github.com/shi13311/shi13311/tree/main/0053-maximum-subarray/) | Medium |
+| [0064-minimum-path-sum](https://github.com/shi13311/shi13311/tree/main/0064-minimum-path-sum/) | Medium |
 | [0066-plus-one](https://github.com/shi13311/shi13311/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/shi13311/shi13311/tree/main/0088-merge-sorted-array/) | Easy |
 ## Hash Table
@@ -83,6 +84,7 @@
 | ------- | ------- |
 | [0005-longest-palindromic-substring](https://github.com/shi13311/shi13311/tree/main/0005-longest-palindromic-substring/) | Medium |
 | [0053-maximum-subarray](https://github.com/shi13311/shi13311/tree/main/0053-maximum-subarray/) | Medium |
+| [0064-minimum-path-sum](https://github.com/shi13311/shi13311/tree/main/0064-minimum-path-sum/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -128,4 +130,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2223-sum-of-scores-of-built-strings](https://github.com/shi13311/shi13311/tree/main/2223-sum-of-scores-of-built-strings/) | Hard |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0064-minimum-path-sum](https://github.com/shi13311/shi13311/tree/main/0064-minimum-path-sum/) | Medium |
 <!---LeetCode Topics End-->
